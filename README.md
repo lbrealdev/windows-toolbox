@@ -22,4 +22,5 @@ powershell -ExecutionPolicy Bypass -File .\scripts\<Script>.ps1
 | Script | Description | Docs |
 | --- | --- | --- |
 | Get-MachineInfo.ps1 | Read-only machine inventory | [Get-MachineInfo.md](docs/scripts/Get-MachineInfo.md) |
+| Test-KeyboardInput.ps1 | Read-only keyboard input diagnosis | [Test-KeyboardInput.md](docs/scripts/Test-KeyboardInput.md) |
 | Install-WingetApps.ps1 | Install apps from a winget list | [Install-WingetApps.md](docs/scripts/Install-WingetApps.md) |
